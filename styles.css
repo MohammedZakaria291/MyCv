@@ -109,6 +109,51 @@ header {
     padding: 20px 50px;
 }
 
+.imag{
+    width : 520px;
+   
+}
+.imag_cont {
+justify-content: end;
+flex-direction: row;    
+position: relative;
+display: flex;
+margin: 20px;
+}
+/* .imag::before {
+    position: absolute;
+    content: "";
+    height: 100px;
+    width: 109px;
+    padding-left: 5px;
+    border: 1px solid var(--main-color);
+    border-radius: 200px;
+    background-color: var(--main-color);
+    border-top-left-radius: -2px;
+    border-top-right-radius: 86px;
+    border-bottom-right-radius: 83px;
+    border-bottom-left-radius: 47px;
+    padding-top: 20px;
+    z-index: -1;
+
+} */
+.imag_cont::before{
+    position: absolute;
+    content: "";
+    height: 500px;
+    width: 450px;
+    padding-left: 5px;
+    border: 1px solid var(--main-color);
+    border-radius: 200px;
+    background-color: var(--main-color);
+    border-top-left-radius: -2px;
+    border-top-right-radius: 86px;
+    border-bottom-right-radius: 83px;
+    border-bottom-left-radius: 47px;
+    padding-top: 20px;
+    z-index: -1;
+
+}
 .logo {
     text-decoration: none;
     color: rgb(25, 26, 27);
@@ -147,7 +192,7 @@ header {
     padding: 115px 40px;
     padding-top: 200px;
     display: flex;
-    flex-direction: column;
+    flex-direction: row-reverse;
     gap: 30px;
 
 }
